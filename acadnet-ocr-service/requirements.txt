@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pytesseract
+opencv-python-headless
+Pillow
+requests
+python-multipart
+fuzzywuzzy
+python-Levenshtein
+python-dotenv
